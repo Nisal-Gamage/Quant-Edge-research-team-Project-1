@@ -1,0 +1,7 @@
+Horizon_Days,N_Overlapping,N_NonOverlapping,N_Effective,DegreesOfFreedom_PerAsset,Statistical_Adequacy
+1,2262,2262,2262.0,161.57,Strongly Supported (Joint 14D & Pairwise)
+2,2261,1131,1131.0,80.79,Strongly Supported (Joint 14D & Pairwise)
+4,2259,565,565.5,40.39,Strongly Supported (Joint 14D & Pairwise)
+8,2255,282,282.8,20.2,Strongly Supported (Joint 14D & Pairwise)
+16,2247,141,141.4,10.1,Strongly Supported (Joint 14D & Pairwise)
+32,2231,70,70.7,5.05,Adequate for Pairwise / Marginal Models
